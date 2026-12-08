@@ -70,5 +70,5 @@ Then tell your agent: "let's make a video."
 
 ## License
 
-MIT. The scan's scoring and field mapping are ported from machinas-ugc-studio (MIT,
-Copyright (c) 2026 Machina); see `LICENSE`.
+MIT; see `LICENSE`. The scan's scoring and field mapping are ported from machinas-ugc-studio
+(MIT, Copyright (c) 2026 Machina); see `NOTICE`.
