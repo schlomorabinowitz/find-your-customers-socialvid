@@ -68,6 +68,15 @@ Then tell your agent: "let's make a video."
   The skill reads it from the `work/` folder instead. One-line fix in `try_local_transcript`:
   fall back to `work_dir / f"{video_path.stem}.json"`.
 
+## Questions, comments, concerns
+
+Open an [issue](https://github.com/schlomorabinowitz/find-your-customers-socialvid/issues) on
+this repo. I read everything, and I'd especially like to hear what broke, what confused you,
+and what you made with it.
+
+One ask: don't be evil. Use this to show real people the real work you do, not to fake
+customers, copy someone else's videos, or mislead anyone.
+
 ## License
 
 MIT; see `LICENSE`. The scan's scoring and field mapping are ported from machinas-ugc-studio
