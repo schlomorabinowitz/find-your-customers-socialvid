@@ -44,9 +44,16 @@ It wraps three skills from [machina-exm/machinas-ugc-studio](https://github.com/
 (MIT): `ugc-teardown`, `ugc-scriptwriter` and `ugc-montage`. Only these three are needed; the
 studio app, its VidLab steps and its other APIs are not used.
 
-1. **The three upstream skills:** copy `skills/ugc-teardown`, `skills/ugc-scriptwriter` and
-   `skills/ugc-montage` from that repo into your skills folder (`~/.claude/skills/` for Claude
-   Code).
+1. **The three upstream skills:** each one is also its own repo, so you can clone just what you
+   need into your skills folder (`~/.claude/skills/` for Claude Code):
+   [ugc-teardown](https://github.com/machina-exm/ugc-teardown),
+   [ugc-scriptwriter](https://github.com/machina-exm/ugc-scriptwriter) and
+   [ugc-montage](https://github.com/machina-exm/ugc-montage).
+   ```bash
+   cd ~/.claude/skills
+   for s in ugc-teardown ugc-scriptwriter ugc-montage; do git clone https://github.com/machina-exm/$s; done
+   ```
+   Or copy the same three folders from `skills/` in the main repo; they're identical.
 2. **This skill:** copy `find-your-customers-socialvid/` into the same folder. `settings.md` gets filled in by
    the setup interview the first time you use it.
 3. **Tools:** Python 3, `ffmpeg`, Google Chrome, `npm i -g playwright-core` (no browser
