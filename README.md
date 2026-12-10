@@ -28,7 +28,10 @@ file and the caption text, and you post.
    and an honest note on fit. You pick.
 4. **Script:** 2–3 scripts per theme in your voice, each aimed at a named kind of customer,
    using only what's true about you, plus a shot list.
-5. **Edit:** trims the pauses, levels to -14 LUFS, and burns captions timed to your words.
+5. **Test run (your choice):** before you film, the computer's own voice reads your chosen
+   script over a test pattern, and step 6 edits it. You see the real length, how the
+   captions break, and that the tools work. Free, about a minute, never posted.
+6. **Edit:** trims the pauses, levels to -14 LUFS, and burns captions timed to your words.
    A 36.6-second test take came out at 28.5 seconds in about 15 seconds.
 
 ## What it won't do
@@ -65,6 +68,10 @@ Then tell your agent: "let's make a video."
 
 ## Notes from the first run
 
+- **Do a test run before you film.** On the first run, the Mac's voice read the chosen script
+  over a test pattern before anything was filmed, and the edit took that 36.6-second take to
+  28.5 seconds. It showed the real length and the caption breaks, and proved the tools
+  worked, at no cost. That's now step 5, offered as a choice once you've picked a script.
 - **Apify's free plan limits runs**, not just credit: about 5 runs per scraper per month, and
   10 results per search. The scan is designed to send all your searches in one run per
   platform to stay under it (not yet proven on a live run; the first scan used one run per search). A platform that returns only `noResults` rows has hit that limit.

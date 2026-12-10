@@ -8,7 +8,7 @@ description: >-
   customers watch on TikTok and Instagram, themes to pick from, scripts in their own voice,
   they film, then a local edit with captions. Use when the user says "let's make a video",
   "film a video", "set up find-your-customers-socialvid", "how do I find customers with video", "what videos
-  should I make", "scan reels/TikTok for ideas", or wants concepts, scripts or edits for
+  should I make", "scan reels/TikTok for ideas", "run a test edit", or wants concepts, scripts or edits for
   videos that bring them customers. Wraps ugc-teardown, ugc-scriptwriter and ugc-montage
   with honest-presenter rules. NOT for AI-generated presenters or fake testimonials, and
   never posts anything.
@@ -153,7 +153,30 @@ For each chosen theme, use `ugc-scriptwriter`, overriding:
 - Deliver 2–3 scripts, swappable openings and endings, and a shot list: phone at eye level,
   light in front, look at the lens, three full takes, footage to `<media>/raw/{date}-{slug}/`.
 
-## Step 5: Edit (local)
+## Step 5: Test run (their choice, before they film)
+
+Once they've picked a script, offer a test run before they film. Recommend it the first
+time; after that, offer it in one line. Their choice either way.
+
+**What it is:** the computer's own voice (`say` on a Mac) reads their chosen script one line
+at a time, with a pause of about a second between lines, laid over an ffmpeg test pattern
+(`testsrc2`, 1080x1920). Then Step 6 edits it exactly as it will edit their real take.
+Free, about a minute, no camera, nothing leaves the computer.
+
+**Why offer it:** they see the script's real length after the pauses are cut, how the
+captions break, and whether any line runs long, before they spend time filming. It also
+proves the tools work: if a step fails, it's an install problem to fix now (the README
+lists the tools), not after they've filmed.
+
+1. Make the test take in `<media>/edit/{date}-{slug}-TEST/clips/01-take.mp4`.
+2. Run Step 6 on it, with the script as `script`.
+3. Show them the before and after lengths and the finished file. Adjust the script if
+   they want, then they film.
+4. Delete the `-TEST` folder once they're done with it.
+
+The computer voice is for this test only. It never goes into a video they post (rule 1).
+
+## Step 6: Edit (local)
 
 Make `<media>/edit/{date}-{slug}/edit.json` naming the chosen take, its script as `script`,
 `"bgm": null`, captions on. Then:
