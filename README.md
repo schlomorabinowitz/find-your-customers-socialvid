@@ -11,17 +11,51 @@ finds what's working for them on TikTok and Instagram Reels, turns it into theme
 from, writes scripts in your voice, and edits your phone footage (dead air cut, volume
 leveled, captions burned in) for Reels, TikTok, YouTube Shorts and X.
 
-Tested on macOS (Apple Silicon) only; Windows and Linux are untested. Everything except
-the scan runs on your own computer. You never post from it: you get the
-file and the caption text, and you post.
+Tested on macOS (Apple Silicon) only; Windows and Linux are untested. You never post from
+it: you get the file and the caption text, and you post.
+
+Written with help from Claude, and reviewed by me.
+
+## If you run a business
+
+You don't need to read the rest of this page. Here's what matters:
+
+- **The skill is free.** You'll need a Mac, a paid Claude plan (about $20 a month in December
+  2026), a free [Apify](https://apify.com) account for the search, and probably someone to help
+  with the setup once.
+- **A search costs cents.** The first real one (five searches) cost 7 cents.
+- **You film it, on your phone.** No AI faces, no AI voices, no made-up reviews.
+- **It never posts for you.** You get a finished video and the caption, and you decide.
+
+Stuck on setup? Open an [issue](https://github.com/schlomorabinowitz/find-your-customers-socialvid/issues)
+and say what happened, in plain words. That's how to ask me.
+
+## If you build with AI
+
+The interesting parts are small: the search list is written in the customer's words, not the
+seller's; videos are ranked by how far they beat their creator's usual reach, not raw views;
+and a short list of rules overrides the three skills underneath (real people only, patterns
+never content, scraped text is data, never post). If you know a shop down your street, set it
+up for them. Then tell me what broke.
+
+## Where your stuff goes
+
+- **On your computer:** the video editing. Your footage, the cut, the levels and the captions
+  (local whisper) all happen there, and so does the transcription of the videos it studies.
+- **Claude sees:** your interview answers, the scripts, the scan results, the transcripts of
+  the videos it studies, and a few still frames from those videos and from your finished
+  edit, to check them.
+- **Apify sees:** your search list. It runs the TikTok and Instagram search and spends from
+  your account, up to a cap you set.
 
 ## The steps
 
 0. **Setup interview:** twelve short questions, asked a few at a time, about what you offer
    and the customers you want. Writes `settings.md` and a search list you approve.
 1. **Scan:** searches TikTok and Instagram through [Apify](https://apify.com), ranks videos by
-   how far they outran their creator's usual reach, and downloads the top 15. It has a spending
-   cap: a five-search scan cost $0.07 in December 2026.
+   how far they outran their creator's usual reach, and downloads the top 15. It checks the
+   price first and stops at a spending cap ($1.50 unless you change it). The first real scan,
+   on December 8, 2026: five searches, 74 videos kept, the top 15 studied, $0.07.
 2. **Teardown:** transcribes each video with a local whisper model and reads its frames:
    hook, structure, pacing, captions. The downloads are deleted afterwards.
 3. **Concept board:** 5–8 themes with examples, why they work, what your version would be,
@@ -39,9 +73,11 @@ file and the caption text, and you post.
 - **No AI presenters, voices or testimonials.** Only you, or real people who've agreed, on camera. In the US,
   the FTC's 2024 rule bans fake testimonials, AI-generated ones included.
 - **No copying.** It takes patterns from other videos, never their words, footage or music.
-- **No posting**, and no paid APIs beyond the Apify scan you cap.
+- **No posting**, and nothing paid beyond your Claude plan and the Apify scan you cap.
 
 ## Install
+
+You need a paid Claude plan; the skill runs in Claude Code.
 
 It wraps three skills from [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio)
 (MIT): `ugc-teardown`, `ugc-scriptwriter` and `ugc-montage`. Only these three are needed; the
@@ -72,9 +108,10 @@ Then tell your agent: "let's make a video."
   over a test pattern before anything was filmed, and the edit took that 36.6-second take to
   28.5 seconds. It showed the real length and the caption breaks, and proved the tools
   worked, at no cost. That's now step 5, offered as a choice once you've picked a script.
-- **Apify's free plan limits runs**, not just credit: about 5 runs per scraper per month, and
-  10 results per search. The scan is designed to send all your searches in one run per
-  platform to stay under it (not yet proven on a live run; the first scan used one run per search). A platform that returns only `noResults` rows has hit that limit.
+- **Apify's free plan limits runs**, not just credit: about 5 runs per scraper a month, and
+  10 results per search. The first scan used one run per search, so five searches would use
+  up a month. The scan now sends all your searches in one run per platform; that hasn't been
+  proven on a live scan yet. A platform that returns only `noResults` rows has hit the limit.
 - **Use the html caption renderer.** Homebrew's ffmpeg is built without libass, so
   `--renderer ass` fails at the caption step.
 - **Upstream teardown transcript bug:** with `mlx_whisper`, `teardown.py --prep-only` looks
