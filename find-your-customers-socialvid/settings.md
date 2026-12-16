@@ -19,6 +19,7 @@ Repeat this block for each kind of customer.
 ## Your voice and your proof
 - **How you sound:** {three words, or a post/page/person you talk like}
 - **What's true and showable:** {results, work, years, reviews you may share; or "showing the work"}
+- **What happens the first time:** {the first lesson, visit, call or order, step by step}
 
 ## Practical
 - **Platforms:** Reels, TikTok, YouTube Shorts

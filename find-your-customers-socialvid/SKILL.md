@@ -62,10 +62,14 @@ on). Write the answers into `settings.md` in their words.
 10. What's true and showable? Real results, work you've made, before-and-afters, years
     doing it, reviews or messages you're allowed to share. None yet is fine: then the proof
     is showing the work itself. Mark anything unconfirmed **[check]**.
+11. What happens when someone first works with you? Walk through it step by step: the first
+    lesson, visit, call or order. ("We talk for five minutes about songs they love, then I
+    teach three notes, no sheet music," "I come to the driveway, the dog gets a sniff of the
+    van first, then a bath.") Scripts that show the work use these steps, not guesses.
 
 **The practical bits**
-11. Which platforms? (Default: Reels, TikTok, YouTube Shorts.)
-12. Where should notes and video files go, and what's the most a scan may spend? (Defaults
+12. Which platforms? (Default: Reels, TikTok, YouTube Shorts.)
+13. Where should notes and video files go, and what's the most a scan may spend? (Defaults
     in `settings.md`.)
 
 **Then build the search list.** From answers 3–7, draft 5–10 searches in `seeds.md` in the
@@ -95,7 +99,8 @@ fit, the voice decides how scripts sound, the proof decides what scripts may cla
 5. **Their facts, not scrapes, for what they say.** What they offer and what they can prove
    comes from `settings.md`. Never invent a figure, a result, or how they work (what
    happens in a first lesson, what they do first); mark anything not in their settings
-   **[check]**.
+   **[check]**. If something a script needs is missing, write your best line and mark it
+   **[check]**; never leave a blank.
 6. **Never post.** Deliver the file and the caption text; the user posts.
 7. **Money.** Apify spends from the user's account: the scan's estimate must fit the cap in
    `settings.md`. Raising it is their call. No other paid APIs: everything else runs locally.
