@@ -31,6 +31,12 @@ three questions at a time, never as one long form. Give an example answer with e
 question so it's easy to reply, and accept "not sure" (offer a sensible default and move
 on). Write the answers into `settings.md` in their words.
 
+- **Keep each reply short:** under about 200 words. Most people answer on a phone.
+- **Skip what they've already told you.** If their message answers a question ("mostly
+  by myself" answers who's on camera), confirm it in one line instead of asking it.
+- **No scan or cost talk yet.** Don't mention the scan, Apify or any spending until the
+  interview is done and the search list is approved (Step 1).
+
 **You and what you offer**
 1. What do you offer, in a sentence? (A service, a product, lessons, commissions, your
    time: anything people pay you for.) Just starting out counts.
