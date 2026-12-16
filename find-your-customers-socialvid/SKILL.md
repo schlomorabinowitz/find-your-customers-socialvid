@@ -93,7 +93,9 @@ fit, the voice decides how scripts sound, the proof decides what scripts may cla
 4. **Their voice.** Before writing any script, read the voice answer in `settings.md`.
    Score scripts against that, not the skill's ad-copy tone.
 5. **Their facts, not scrapes, for what they say.** What they offer and what they can prove
-   comes from `settings.md`. Never invent a figure; mark anything unconfirmed **[check]**.
+   comes from `settings.md`. Never invent a figure, a result, or how they work (what
+   happens in a first lesson, what they do first); mark anything not in their settings
+   **[check]**.
 6. **Never post.** Deliver the file and the caption text; the user posts.
 7. **Money.** Apify spends from the user's account: the scan's estimate must fit the cap in
    `settings.md`. Raising it is their call. No other paid APIs: everything else runs locally.
