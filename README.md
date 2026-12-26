@@ -1,15 +1,19 @@
 # find-your-customers-socialvid
 
-A Claude skill for **anyone looking for customers** (a freelancer, a shop owner, a tutor,
-an artist, a therapist, a side gig, a small team) to make short social videos with **real
-people** on camera.
+Helps **local and small businesses** make short videos about what their customers are already
+asking for, with **real people** on camera.
 
-The first time you use it, it asks about you and, mostly, about the customers you want:
-who they are, what they're worried about or hoping for, how they'd say it, what makes them
-hesitate, who they already watch. From that it builds a search list in **their** words,
-finds what's working for them on TikTok and Instagram Reels, turns it into themes you choose
-from, writes scripts in your voice, and edits your phone footage (dead air cut, volume
-leveled, captions burned in) for Reels, TikTok, YouTube Shorts and X.
+You tell it who you want to reach: what they're worried about or hoping for, how they'd say
+it, what makes them hesitate, who they already watch. Then Claude:
+
+- **Searches in your customers' words.** "My kid hates math," not "tutoring services."
+- **Finds what's working for them** on TikTok and Instagram Reels, and sorts it into themes
+  you pick from.
+- **Writes scripts in your voice** from what's true about your business.
+- **Edits what you film on your phone:** dead air cut, volume leveled, captions burned in,
+  ready for Reels, TikTok, YouTube Shorts and X.
+
+Work for yourself? It's for you too: tutors, artists, freelancers, side gigs.
 
 Tested on macOS (Apple Silicon) only; Windows and Linux are untested. You never post from
 it: you get the file and the caption text, and you post.
