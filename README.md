@@ -142,3 +142,5 @@ customers, copy someone else's videos, or mislead anyone.
 
 MIT; see `LICENSE`. The scan's scoring and field mapping are ported from machinas-ugc-studio
 (MIT, Copyright (c) 2026 Machina); see `NOTICE`.
+
+made with ❤️ by Schlomo
