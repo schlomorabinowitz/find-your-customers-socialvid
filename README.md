@@ -1,5 +1,7 @@
 # find-your-customers-socialvid
 
+[![How it works, with a dog groomer as the example. 1: your customers already told you what to film, "my dog hates nail trims." 2: see what they already watch. 3: pick the idea that sounds like you. 4: film it on your own phone. 5: get a finished video to post.](images/how-it-works.jpg)](images/how-it-works.jpg)
+
 Helps **local and small businesses** make short videos about what their customers are already
 asking for, with **real people** on camera.
 
@@ -35,6 +37,10 @@ Stuck on setup? Open an [issue](https://github.com/schlomorabinowitz/find-your-c
 and say what happened, in plain words. That's how to ask me.
 
 ## If you build with AI
+
+[![The five steps in detail, with a math tutor as the example: interview, scan, choose, film, edit. It shows the search list, how videos are scored, the fit check, the script and the edit.](images/how-it-works-detailed.jpg)](images/how-it-works-detailed.jpg)
+
+*Click either picture to see it full size.*
 
 The interesting parts are small: the search list is written in the customer's words, not the
 seller's; videos are ranked by how far they beat their creator's usual reach, not raw views;
